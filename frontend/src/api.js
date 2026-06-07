@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const api = axios.create({ baseURL: '/api' });
+const api = axios.create({ baseURL: 'https://todo-app-kuc0.onrender.com/api' });
 
 export const getTasks = (filter = 'all') =>
   api.get(`/tasks${filter !== 'all' ? `?filter=${filter}` : ''}`);
